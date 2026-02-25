@@ -1,0 +1,28 @@
+site_name: ld-json-schema-validator
+site_description: Validate JSON-LD schema.org markup against servpro_gatsby-style structure
+
+theme:
+  name: shadcn
+
+# Avoid repo/edit link rendering as "None" when no repo is set
+repo_url: 'https://github.com/servpro/ld-json-schema-validator'
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: true
+            show_root_heading: true
+
+nav:
+  - Home: index.md
+  - Rules: rules.md
+  - CLI: cli.md
+  - Validation Exceptions: validation.md
+  - Usage: usage.md
+  - Configuration: configuration.md
+  - CI example: ci-example.md

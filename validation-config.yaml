@@ -1,0 +1,40 @@
+# Optional: base_url (can be overridden by --base-url)
+# base_url: https://example.com
+
+paths:
+  # national
+  - /
+  - /about/contact
+  - /about/preferred-vendor
+  - /about/leadership
+  - /about/leadership/brett-ponton
+  - /leadership/joy-wald
+  - /about/history
+  - /about/insurance-professionals
+  - /about/first-responder
+  - /about/golf
+  - /about/news/media-resource
+  - /about/news-press-releases
+  - /news-press-releases/253111-servpro-proudly-sponsors-cnn-heroes-an-all-star-tribute-honoring-five-inspiring-changemakers
+  - /about/news/community
+  - /news-press-releases/250228-first-responders-children-foundation-servpro-honor-first-responders-after-wildfires
+  - /about/advertising
+  - /services/water-damage
+  - /locations
+  - /locations/tn
+  - /locations/tn/nashville-restoration
+  - /resources
+  - /resources/water-damage/preventing-ice-dams
+  - /resources/storm-damage
+  - /resources/how-to-winterize-your-home
+  - /resources/faq
+  - /resources/faq/mold-remediation
+  - /resources/glossary
+  - /resources/glossary/groundwater
+  # microsites
+  - /locations/tn/servpro-of-sumner-county
+  - /locations/tn/servpro-of-sumner-county/services/fire-damage
+  - /locations/tn/servpro-of-sumner-county/careers
+  - /locations/tn/servpro-of-sumner-county/about
+  - /locations/tn/servpro-of-sumner-county/about/team
+  - /locations/tn/servpro-of-sumner-county/contact
